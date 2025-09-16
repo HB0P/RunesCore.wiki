@@ -43,7 +43,7 @@ Runes can be easily added to loot tables using the `runescore:set_rune` loot fun
 
 This function has a single parameter, `rune`, which is the id of the rune to apply, as defined above
 
-If you want to add runes to existing loot tables, you may use one of these mods
+If you want to add runes to existing vanilla loot tables, you may use one of these mods
 
 [Loot Modifier](https://modrinth.com/mod/loot-modifier) | [Loot Table Modifier](https://modrinth.com/mod/loot-table-modifier) | [Lootify](https://modrinth.com/mod/lootify)
 
