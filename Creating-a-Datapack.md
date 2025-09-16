@@ -1,2 +1,14 @@
-Runes Core does not add any runes by default. Therefore, a datapack is needed to add runes.<br>
-Some pre-made datapacks exist for vanilla runes, but for modded runes (or for custom vanilla runes) you'll need to make your own.
+Runes Core does not add any runes by default, so a datapack is needed to add runes
+
+Some [pre-made datapacks](https://github.com/HB0P/RunesCore/wiki/List-of-Existing-Datapacks) exist for vanilla runes, but for modded runes (or for custom vanilla runes) you'll need to make your own
+
+## Defining Runes
+Each rune is defined in its own json file, located at `data/<namespace>/runescore/rune/<id>.json`
+
+The file name is the id of the rune, used to reference the rune (for example from loot tables or the `removes_runes` field)
+
+The json file has the following fields:
+
+`size` (default 0): The size of the rune, i.e. the number of rune slots it will take up when applied
+
+`enchantments` (required): A dictionary of 
