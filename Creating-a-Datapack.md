@@ -1,1 +1,2 @@
-placeholdwr
+Runes Core does not add any runes by default. Therefore, a datapack is needed to add runes.
+Some pre-made datapacks exist for vanilla runes, but for modded runes (or for custom vanilla runes) you'll need to make your own.
