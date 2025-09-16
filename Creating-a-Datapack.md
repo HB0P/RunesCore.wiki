@@ -17,7 +17,7 @@ The json file has the following fields:
 
 `removes_enchantments` (optional): A list of enchantment ids (or a single enchantment id), all runes containing this enchantment will be removed when this rune is applied
 
-### Example Rune File
+### Example Rune
 ```
 {
   "size": 4,
