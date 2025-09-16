@@ -37,3 +37,31 @@ The json file has the following fields:
   ]
 }
 ```
+
+## Loot Tables
+Runes can be easily added to loot tables using the `runescore:set_rune` loot function
+
+This function has a single parameter, `rune`, which is the id of the rune to apply, as defined above
+
+### Example Loot Table
+```
+{
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "runescore:rune",
+          "functions": [
+            {
+              "function": "runescore:set_rune",
+              "rune": "example:example_rune"
+            }
+          ]
+        }
+      ],
+      "rolls": 1
+    }
+  ]
+}
+```
