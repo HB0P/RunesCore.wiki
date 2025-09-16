@@ -65,3 +65,30 @@ This function has a single parameter, `rune`, which is the id of the rune to app
   ]
 }
 ```
+
+## Rune Capacity
+Items do not have a rune capacity by default, meaning an unlimited number of runes can be applied
+
+Rune capacity is modified using the `runescore:rune_capacity` component, which is an integer
+
+This component can be modified in any of the normal ways, but it is recommended to make use of one of the following default component modification mods to change it
+
+[Item Components](https://modrinth.com/mod/item-components) | [Default Components](https://modrinth.com/mod/default-components) | [Defaulted](https://modrinth.com/mod/defaulted)
+
+### Example Rune Capacity Modification
+
+The following example uses the Item Components mod, but the structure is similar for the other mods
+
+The file is located at `data/<namespace>/item_components/<name>.json`, where name can be anything
+
+```
+{
+  "targets": [
+    "#minecraft:enchantable/sword",
+    "#minecraft:enchantable/axe"
+  ],
+  "components": {
+    "runescore:rune_capacity": 20
+  }
+}
+```
