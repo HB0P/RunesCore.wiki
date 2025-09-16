@@ -9,6 +9,31 @@ The file name is the id of the rune, used to reference the rune (for example fro
 
 The json file has the following fields:
 
-`size` (default 0): The size of the rune, i.e. the number of rune slots it will take up when applied
+`size` (optional, default 0): The size of the rune, i.e. the number of rune slots it will take up when applied
 
-`enchantments` (required): A dictionary of 
+`enchantments` (required): A dictionary whose keys are item tags, and whose values are a dictionary of enchantment levels
+
+`removes_runes` (optional): A list of rune ids (or a single rune id) which will be removed when this rune is applied
+
+`removes_enchantments` (optional): A list of enchantment ids (or a single enchantment id), all runes containing this enchantment will be removed when this rune is applied
+
+### Example Rune File
+```
+{
+  "size": 4,
+  "enchantments": {
+    "#minecraft:enchantable/sword": {
+      "minecraft:sharpness": 3,
+      "minecraft:sweeping_edge": 1
+    },
+    "#minecraft:enchantable/bow": {
+      "minecraft:power": 3
+    }
+  },
+  "removes_runes": "example:example_rune",
+  "removes_enchantments": [
+    "minecraft:smite",
+    "minecraft:bane_of_arthropods"
+  ]
+}
+```
