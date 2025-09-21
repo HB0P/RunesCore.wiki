@@ -2,7 +2,7 @@ RunesCore is a mod which overhauls the Minecraft enchantment system using runes.
 
 RunesCore does not add any runes by itself, so a seperate datapack is needed to add runes. This wiki outlines what is needed to create these datapacks.
 
-Before creating a datapack, see if the list of [pre-existing datapacks] has what you need
+Before creating a datapack, see if the [list of existing datapacks](https://github.com/HB0P/RunesCore/wiki/List-of-Existing-Datapacks) has what you need
 
 Otherwise, get started with [creating a datapack](https://github.com/HB0P/RunesCore/wiki/Creating-a-Datapack)
 
