@@ -8,4 +8,4 @@ RunesCore does not add any runes by itself, so a seperate datapack is needed to 
 
 3. Once you've created a datapack, it is highly recommended to also [create a resource pack](https://github.com/HB0P/RunesCore/wiki/Creating-a-Resource-Pack) for custom names and textures
 
-If you upload your datapack to modrinth (or similar site), make sure to add RunesCore as a dependency. If you want your datapack on the list of existing datapacks, create an issue with a link.
+4. If you want to publish your datapack and resource pack, see the [publishing advice](https://github.com/HB0P/RunesCore/wiki/Publishing)
