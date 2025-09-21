@@ -1,0 +1,1 @@
+If you want custom names and textures for each of your new runes (highly recommended), you will need to create a resource pack alongside your data pack
