@@ -18,7 +18,8 @@ The json file has the following fields:
 `removes_enchantments` (optional): A list of enchantment ids (or a single enchantment id), all runes containing this enchantment will be removed when this rune is applied
 
 ### Example Rune
-```
+```json
+// data/example/runescore/rune/example.json
 {
   "size": 4,
   "enchantments": {
@@ -54,7 +55,8 @@ If you want to add runes to existing vanilla loot tables, you may use one of the
 [Loot Modifier](https://modrinth.com/mod/loot-modifier) | [Loot Table Modifier](https://modrinth.com/mod/loot-table-modifier) | [Lootify](https://modrinth.com/mod/lootify)
 
 ### Example Loot Table
-```
+```json
+// data/example/loot_table/gives_rune.json
 {
   "pools": [
     {
@@ -92,7 +94,8 @@ The following example uses the Item Components mod, but the structure is similar
 
 The file is located at `data/<namespace>/item_components/<name>.json`, where name can be anything
 
-```
+```json
+// data/example/item_components/capacity_20.json
 {
   "targets": [
     "#minecraft:enchantable/sword",
