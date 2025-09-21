@@ -6,4 +6,4 @@ Before creating a datapack, see if the [list of existing datapacks](https://gith
 
 Otherwise, get started with [creating a datapack](https://github.com/HB0P/RunesCore/wiki/Creating-a-Datapack)
 
-Once you've created a datapack, it is highly recommended to also [create a resource pack] for custom names and textures
+Once you've created a datapack, it is highly recommended to also [create a resource pack](https://github.com/HB0P/RunesCore/wiki/Creating-a-Resource-Pack) for custom names and textures
