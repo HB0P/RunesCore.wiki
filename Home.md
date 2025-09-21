@@ -8,4 +8,4 @@ Otherwise, get started with [creating a datapack](https://github.com/HB0P/RunesC
 
 Once you've created a datapack, it is highly recommended to also [create a resource pack](https://github.com/HB0P/RunesCore/wiki/Creating-a-Resource-Pack) for custom names and textures
 
-If you want your datapack on the list of existing datapacks, upload it to modrinth (or similar site) and create an issue with a link
+If you upload your datapack to modrinth (or similar site), make sure to add RunesCore as a dependency. If you want your datapack on the list of existing datapacks, create an issue with a link.
