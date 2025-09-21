@@ -9,7 +9,7 @@ The file name is the id of the rune, used to reference the rune (for example fro
 
 The json file has the following fields:
 
-`size` (optional, default 0): The size of the rune, i.e. the number of rune slots it will take up when applied
+`size` (optional, default `0`): The size of the rune, i.e. the number of rune slots it will take up when applied
 
 `enchantments` (required): A dictionary whose keys are item tags, and whose values are a dictionary of enchantment levels
 
@@ -41,7 +41,13 @@ The json file has the following fields:
 ## Loot Tables
 Runes can be easily added to loot tables using the `runescore:set_rune` loot function
 
-This function has a single parameter, `rune`, which is the id of the rune to apply, as defined above
+The loot function has the following fields:
+
+`rune` (required): The id of the rune to apply, as defined above
+
+`set_name` (optional, default `true`): Whether to set the name of the rune
+
+`set_model` (optional, default `true`): Whether to set the model of the rune
 
 If you want to add runes to existing vanilla loot tables, you may use one of these mods
 
