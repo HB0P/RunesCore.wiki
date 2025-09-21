@@ -65,7 +65,8 @@ If you want to add runes to existing vanilla loot tables, you may use one of the
           "functions": [
             {
               "function": "runescore:set_rune",
-              "rune": "example:example_rune"
+              "rune": "example:example_rune",
+              "set_model": false
             }
           ]
         }
